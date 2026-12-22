@@ -45,12 +45,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/yogeshdot/LeetCode/tree/master/0268-missing-number) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/yogeshdot/LeetCode/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/yogeshdot/LeetCode/tree/master/0268-missing-number) |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/yogeshdot/LeetCode/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2270-number-of-ways-to-split-array](https://github.com/yogeshdot/LeetCode/tree/master/2270-number-of-ways-to-split-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/yogeshdot/LeetCode/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
+## Recursion
+|  |
+| ------- |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/yogeshdot/LeetCode/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
+## Memoization
+|  |
+| ------- |
+| [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/yogeshdot/LeetCode/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 <!---LeetCode Topics End-->
