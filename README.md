@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/yogeshdot/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/yogeshdot/LeetCode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yogeshdot/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [2270-number-of-ways-to-split-array](https://github.com/yogeshdot/LeetCode/tree/master/2270-number-of-ways-to-split-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -48,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/yogeshdot/LeetCode/tree/master/0268-missing-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [2270-number-of-ways-to-split-array](https://github.com/yogeshdot/LeetCode/tree/master/2270-number-of-ways-to-split-array) |
 <!---LeetCode Topics End-->
