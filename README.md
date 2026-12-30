@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/yogeshdot/LeetCode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/yogeshdot/LeetCode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yogeshdot/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yogeshdot/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2270-number-of-ways-to-split-array](https://github.com/yogeshdot/LeetCode/tree/master/2270-number-of-ways-to-split-array) |
 ## Hash Table
 |  |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/yogeshdot/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/yogeshdot/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/yogeshdot/LeetCode/tree/master/0409-longest-palindrome) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yogeshdot/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/yogeshdot/LeetCode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/yogeshdot/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yogeshdot/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -85,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/yogeshdot/LeetCode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/yogeshdot/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/yogeshdot/LeetCode/tree/master/0409-longest-palindrome) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yogeshdot/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
