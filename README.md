@@ -109,4 +109,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/yogeshdot/LeetCode/tree/master/0409-longest-palindrome) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/yogeshdot/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
