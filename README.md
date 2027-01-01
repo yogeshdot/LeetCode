@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/yogeshdot/LeetCode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yogeshdot/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/yogeshdot/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2090-k-radius-subarray-averages](https://github.com/yogeshdot/LeetCode/tree/master/2090-k-radius-subarray-averages) |
 | [2270-number-of-ways-to-split-array](https://github.com/yogeshdot/LeetCode/tree/master/2270-number-of-ways-to-split-array) |
 ## Hash Table
 |  |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/yogeshdot/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/yogeshdot/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/yogeshdot/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2090-k-radius-subarray-averages](https://github.com/yogeshdot/LeetCode/tree/master/2090-k-radius-subarray-averages) |
 ## Queue
 |  |
 | ------- |
